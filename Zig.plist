@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BBLMLanguageDisplayName</key>
+	<string>Zig</string>
+	<key>BBLMLanguageCode</key>
+	<string>Zig_</string>
+	<key>BBLMSuffixMap</key>
+	<array>
+		<dict>
+			<key>BBLMLanguageSuffix</key>
+			<string>.zig</string>
+		</dict>
+		<dict>
+			<key>BBLMLanguageSuffix</key>
+			<string>.zon</string>
+		</dict>
+	</array>
+	<key>BBLMColorsSyntax</key>
+	<true/>
+	<key>BBLMScansFunctions</key>
+	<true/>
+	<key>BBLMIsCaseSensitive</key>
+	<true/>
+	<key>BBLMSupportsTextCompletion</key>
+	<true/>
+	<key>BBLMCommentLineDefault</key>
+	<string>//</string>
+
+	<key>BBLMKeywordList</key>
+	<array>
+		<string>addrspace</string>
+		<string>align</string>
+		<string>allowzero</string>
+		<string>and</string>
+		<string>anyframe</string>
+		<string>anytype</string>
+		<string>asm</string>
+		<string>async</string>
+		<string>await</string>
+		<string>break</string>
+		<string>callconv</string>
+		<string>catch</string>
+		<string>comptime</string>
+		<string>const</string>
+		<string>continue</string>
+		<string>defer</string>
+		<string>else</string>
+		<string>enum</string>
+		<string>errdefer</string>
+		<string>error</string>
+		<string>export</string>
+		<string>extern</string>
+		<string>fn</string>
+		<string>for</string>
+		<string>if</string>
+		<string>inline</string>
+		<string>linksection</string>
+		<string>noalias</string>
+		<string>noinline</string>
+		<string>nosuspend</string>
+		<string>opaque</string>
+		<string>or</string>
+		<string>orelse</string>
+		<string>packed</string>
+		<string>pub</string>
+		<string>resume</string>
+		<string>return</string>
+		<string>struct</string>
+		<string>suspend</string>
+		<string>switch</string>
+		<string>test</string>
+		<string>threadlocal</string>
+		<string>try</string>
+		<string>union</string>
+		<string>unreachable</string>
+		<string>usingnamespace</string>
+		<string>var</string>
+		<string>volatile</string>
+		<string>while</string>
+		<!-- literals -->
+		<string>true</string>
+		<string>false</string>
+		<string>null</string>
+		<string>undefined</string>
+		<!-- primitive types -->
+		<string>anyerror</string>
+		<string>anyopaque</string>
+		<string>bool</string>
+		<string>comptime_float</string>
+		<string>comptime_int</string>
+		<string>c_char</string>
+		<string>c_int</string>
+		<string>c_long</string>
+		<string>c_longdouble</string>
+		<string>c_longlong</string>
+		<string>c_short</string>
+		<string>c_uint</string>
+		<string>c_ulong</string>
+		<string>c_ulonglong</string>
+		<string>c_ushort</string>
+		<string>f16</string>
+		<string>f32</string>
+		<string>f64</string>
+		<string>f80</string>
+		<string>f128</string>
+		<string>i8</string>
+		<string>i16</string>
+		<string>i32</string>
+		<string>i64</string>
+		<string>i128</string>
+		<string>isize</string>
+		<string>noreturn</string>
+		<string>type</string>
+		<string>u8</string>
+		<string>u16</string>
+		<string>u32</string>
+		<string>u64</string>
+		<string>u128</string>
+		<string>usize</string>
+		<string>void</string>
+	</array>
+
+	<key>Language Features</key>
+	<dict>
+		<key>Identifier and Keyword Character Class</key>
+		<string>A-Za-z0-9_</string>
+
+		<key>Open Line Comments</key>
+		<string>//</string>
+
+		<key>Open Statement Blocks</key>
+		<string>{</string>
+		<key>Close Statement Blocks</key>
+		<string>}</string>
+
+		<key>Open Strings 1</key>
+		<string>"</string>
+		<key>Close Strings 1</key>
+		<string>"</string>
+		<key>Escape Char in Strings 1</key>
+		<string>\</string>
+		<key>Terminator for Strings 1</key>
+		<string>\r\n</string>
+
+		<key>Open Strings 2</key>
+		<string>'</string>
+		<key>Close Strings 2</key>
+		<string>'</string>
+		<key>Escape Char in Strings 2</key>
+		<string>\</string>
+		<key>Terminator for Strings 2</key>
+		<string>\r\n</string>
+
+		<key>Function Pattern</key>
+		<string>(?x:
+			^[ \t]*
+			(?P&lt;function&gt;
+				(?: (?: pub | export | inline | noinline | extern (?: [ \t]+ "[^"]*" )? ) [ \t]+ )*
+				fn [ \t]+
+				(?P&lt;function_name&gt; [A-Za-z_][A-Za-z0-9_]* )
+				[ \t]* \(
+			)
+		)</string>
+	</dict>
+</dict>
+</plist>
